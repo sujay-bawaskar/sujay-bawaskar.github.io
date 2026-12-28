@@ -25,4 +25,4 @@ jobs:
           bundler-cache: true
 
       - name: Check links
-        run: bundle exec htmlproofer _site --disable-external
+        run: bundle exec htmlproofer _site --disable-external=true
