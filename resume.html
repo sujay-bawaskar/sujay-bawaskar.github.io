@@ -1,0 +1,63 @@
+---
+title: Resume
+permalink: /resume/
+description: Resume of Sujay Bawaskar, Lead Engineer, Data and AI Platform at Deutsche Bank, Berlin
+body_class: resume
+---
+{% assign p = site.data.profile %}
+<div class="band cv">
+  <header>
+    <h1>{{ p.name }}</h1>
+    <p class="role">{{ p.role }}</p>
+    <p>{{ p.location }} · <a href="{{ p.linkedin }}">linkedin.com/in/sujaybawaskar</a> · <a href="{{ p.github }}">github.com/sujay-bawaskar</a></p>
+    <button class="button" type="button" id="print" hidden>Print or save as PDF</button>
+  </header>
+
+  <section>
+    <h2>Summary</h2>
+    <p>Lead engineer with more than 18 years of experience across AI governance, API platforms, data engineering, search and integration.</p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <dl class="skills">
+      {% for s in p.skills %}<div><dt>{{ s.name }}</dt><dd>{{ s.items }}</dd></div>
+      {% endfor %}
+    </dl>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    {% for w in site.data.work %}{% unless w.earlier %}
+    <article>
+      <h3>{{ w.title }}</h3>
+      <p class="when">{{ w.company }}, {{ w.place }} · {{ w.from }} to {{ w.to | replace: 'Present', 'present' }}</p>
+      <ul>
+        {% for b in w.points %}<li>{{ b }}</li>
+        {% endfor %}
+      </ul>
+    </article>
+    {% endunless %}{% endfor %}
+    <article>
+      <h3>Earlier roles</h3>
+      <ul>
+        {% assign earlier = site.data.work | where: "earlier", true %}{% for w in earlier %}<li>{{ w.title }}, {{ w.company }} · {{ w.from }} to {{ w.to }}</li>
+        {% endfor %}
+      </ul>
+    </article>
+  </section>
+
+  <section>
+    <h2>Certifications</h2>
+    <ul>
+      {% for c in p.certifications %}<li>{{ c | escape }}</li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <h3>{{ p.education.degree }}</h3>
+    <p class="when">{{ p.education.school }} · {{ p.education.dates }}</p>
+  </section>
+</div>
