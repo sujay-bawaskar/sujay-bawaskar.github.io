@@ -17,9 +17,6 @@ if (chips) {
     const button = e.target.closest('button');
     if (button) show(button.dataset.topic);
   });
-  for (const hex of document.querySelectorAll('.hex a')) {
-    hex.addEventListener('click', () => show(hex.dataset.topic));
-  }
 }
 
 const print = document.getElementById('print');

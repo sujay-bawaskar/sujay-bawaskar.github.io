@@ -7,15 +7,15 @@ linkedin: https://www.linkedin.com/in/sujaybawaskar
 github: https://github.com/sujay-bawaskar
 x: https://twitter.com/sujaybawaskar
 
-# The hexagons around the photo, clockwise from top left. Each one filters the
-# work list to the roles that carry the same topic in _data/work.yml.
+# The filter buttons above the work history. Each one shows the roles that carry
+# the same topic in _data/work.yml.
 topics:
-  - { id: governance, name: AI governance, lines: [AI, governance], tone: accent }
-  - { id: api, name: APIs and MCP, lines: [APIs, and MCP], tone: now }
-  - { id: sdlc, name: AI-enabled SDLC, lines: [AI-enabled, SDLC], tone: now }
-  - { id: data, name: Data platforms, lines: [Data, platforms], tone: past }
-  - { id: search, name: Search, lines: [Search], tone: past }
-  - { id: integration, name: Integration, lines: [Integration], tone: past }
+  - { id: governance, name: AI governance }
+  - { id: api, name: APIs and MCP }
+  - { id: sdlc, name: AI-enabled SDLC }
+  - { id: data, name: Data platforms }
+  - { id: search, name: Search }
+  - { id: integration, name: Integration }
 
 focus_intro: In the API Portal team, we enable every kind of API across the bank, from REST to the Model Context Protocol (MCP).
 focus:
