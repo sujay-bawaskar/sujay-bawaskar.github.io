@@ -16,10 +16,11 @@ timezone: Europe/Berlin
 
 title: Sujay Bawaskar # the main title
 
-tagline: My journal # it will display as the sub-title
+tagline: Lead Engineer, Data and AI Platform # it will display as the sub-title
 
 description: >- # used by seo meta and the atom feed
-  My technical writing blog.
+  Sujay Bawaskar is a lead engineer at Deutsche Bank in Berlin, working on AI governance,
+  API and MCP platforms, and AI-enabled software delivery.
 
 # Fill in the protocol & hostname for your site.
 # e.g. 'https://username.github.io', note that it does not end with a '/'.
