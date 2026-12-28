@@ -1,0 +1,28 @@
+# Builds the site the way GitHub Pages does and checks its links.
+# Publishing is separate: GitHub Pages publishes main by itself.
+name: Check site
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Build site
+        uses: actions/jekyll-build-pages@v1
+
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+
+      - name: Check links
+        run: bundle exec htmlproofer _site --disable-external

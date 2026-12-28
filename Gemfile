@@ -1,11 +1,7 @@
 source "https://rubygems.org"
 
-gem "jekyll", "~> 4.4"
-
-group :jekyll_plugins do
-  gem "jekyll-seo-tag", "~> 2.8"
-  gem "jekyll-sitemap", "~> 1.4"
-end
+# The same Jekyll version and plugins that GitHub Pages uses to publish the site
+gem "github-pages", group: :jekyll_plugins
 
 group :test do
   gem "html-proofer", "~> 4.4"
