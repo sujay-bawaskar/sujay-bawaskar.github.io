@@ -13,6 +13,8 @@
   --line: #06262d;
   --field: #8fdcea;
   --deep: #0b4a58;
+  --highlight: #0b4a58;
+  --highlight-ink: #fff;
   --accent: #cf2f1b;
   --button: #06262d;
   --button-ink: #fff;
@@ -25,6 +27,8 @@
     --line: #35565e;
     --field: #0b3c47;
     --deep: #0b3c47;
+    --highlight: #8fdcea;
+    --highlight-ink: #06262d;
             --button: #8fdcea;
     --button-ink: #06262d;
   }
@@ -90,6 +94,17 @@ a:hover { text-decoration-thickness: 2px; }
 .button:hover { text-decoration: underline; }
 .quiet { background: none; color: var(--ink); border-color: currentColor; }
 
+.highlight {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 20px clamp(32px, 6vw, 96px);
+  padding-block: clamp(40px, 5vw, 72px);
+  background: var(--highlight);
+  color: var(--highlight-ink);
+}
+.highlight > div { display: grid; gap: 16px; font-size: clamp(19px, 1.7vw, 22px); line-height: 1.45; }
+.highlight .result { font-weight: 700; }
+
 .intro { margin-top: 16px; font-size: 20px; }
 .three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(24px, 4vw, 56px); margin-top: 40px; }
 .three h3 { font-size: 24px; margin-bottom: 10px; }
@@ -153,7 +168,7 @@ dt { font-weight: 700; font-size: 20px; }
 .skills dt { font-size: inherit; }
 
 @media (max-width: 820px) {
-  .hero, .three, .split, .rows > li, .cv section, .skills div { grid-template-columns: minmax(0, 1fr); }
+  .hero, .highlight, .three, .split, .rows > li, .cv section, .skills div { grid-template-columns: minmax(0, 1fr); }
   .cv section > *, .cv h2 { grid-column: 1; grid-row: auto; }
   .cv h2 { margin-bottom: 12px; }
   .hero img { order: -1; width: 152px; }

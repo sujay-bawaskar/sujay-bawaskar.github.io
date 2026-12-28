@@ -17,6 +17,12 @@ topics:
   - { id: search, name: Search }
   - { id: integration, name: Integration }
 
+# The highlighted band under the introduction on the home page
+highlight:
+  title: Engineering context for AI agents
+  text: "Designs and builds shared engineering knowledge bases that AI agents work from: architecture, conventions, glossary and workflows in one place."
+  result: Teams deliver up to 20x faster with it, a result validated at Deutsche Bank.
+
 focus_intro: In the API Portal team, we enable every kind of API across the bank, from REST to the Model Context Protocol (MCP).
 focus:
   - title: AI governance

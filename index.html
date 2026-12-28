@@ -15,6 +15,14 @@
   <img src="{{ '/assets/img/sujay.jpg' | relative_url }}" width="360" height="360" alt="Portrait of {{ p.name }}">
 </section>
 
+<section class="band highlight" id="engineering-context">
+  <h2>{{ p.highlight.title }}</h2>
+  <div>
+    <p>{{ p.highlight.text }}</p>
+    <p class="result">{{ p.highlight.result }}</p>
+  </div>
+</section>
+
 <section class="band" id="focus">
   <h2>What I'm working on</h2>
   <p class="intro">{{ p.focus_intro }}</p>
