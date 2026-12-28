@@ -30,7 +30,7 @@ focus:
   - title: API and MCP platforms
     text: Shaping how internal and AI-facing APIs are designed, published and governed on the bank's API portal.
   - title: AI-enabled software delivery
-    text: An SDLC ecosystem I invented and rolled out, built on hexagonal architecture and an ontology. It increased team productivity 20x.
+    text: An SDLC ecosystem I invented and rolled out, built on hexagonal architecture and an ontology.
 
 about:
   - I started out in 2008 as a Java developer in Pune, India. From there I moved into messaging and integration, then into search, and later into leading the teams that build these platforms.
