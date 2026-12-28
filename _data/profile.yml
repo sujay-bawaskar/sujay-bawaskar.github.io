@@ -1,0 +1,65 @@
+name: Sujay Bawaskar
+role: Lead Engineer, Data and AI Platform at Deutsche Bank
+location: Berlin, Germany
+intro: I help engineering teams at a global bank adopt AI safely and at scale.
+experience: More than 18 years of building software and leading teams, from integration and search to data platforms and AI.
+linkedin: https://www.linkedin.com/in/sujaybawaskar
+github: https://github.com/sujay-bawaskar
+x: https://twitter.com/sujaybawaskar
+
+# The filter buttons above the work history. Each one shows the roles that carry
+# the same topic in _data/work.yml.
+topics:
+  - { id: governance, name: AI governance }
+  - { id: api, name: APIs and MCP }
+  - { id: sdlc, name: AI-enabled SDLC }
+  - { id: data, name: Data platforms }
+  - { id: search, name: Search }
+  - { id: integration, name: Integration }
+
+# The highlighted band under the introduction on the home page
+highlight:
+  title: Engineering context for AI agents
+  text: "Designs and builds shared engineering knowledge bases that AI agents work from: architecture, conventions, glossary and workflows in one place."
+  result: Teams deliver up to 20x faster with it, a result validated at Deutsche Bank.
+
+focus_intro: In the API Portal team, we enable every kind of API across the bank, from REST to the Model Context Protocol (MCP).
+focus:
+  - title: AI governance
+    text: Turning complex AI onboarding requirements into a clear, repeatable path for engineering teams.
+  - title: API and MCP platforms
+    text: Shaping how internal and AI-facing APIs are designed, published and governed on the bank's API portal.
+  - title: AI-enabled software delivery
+    text: An SDLC ecosystem I invented and rolled out, built on hexagonal architecture and an ontology.
+
+about:
+  - I started out in 2008 as a Java developer in Pune, India. From there I moved into messaging and integration, then into search, and later into leading the teams that build these platforms.
+  - I joined Deutsche Bank in 2023 to lead a data platform team for Cash Management, and moved to the Data and AI Platform in July 2026.
+principles:
+  - title: Hands-on leadership
+    text: I have managed and mentored engineers while still designing and building alongside them.
+  - title: Clear paths over heavy process
+    text: Whether it is AI onboarding or a release process, I try to make the right way the easy way.
+  - title: Security from the start
+    text: I am the Technical Information Security Officer (TISO) for my team, so security and compliance are part of the design.
+open_source:
+  name: msbotbuilder-go
+  url: https://github.com/infracloudio/msbotbuilder-go
+  text: a Go SDK for building Microsoft Teams bots. My contributions include new features, bug fixes and support for testing against a mock Microsoft Teams server.
+
+skills:
+  - { name: AI and APIs, items: "AI governance, Model Context Protocol (MCP), API platforms, AI-assisted SDLC" }
+  - { name: Data and search, items: "Apache Airflow, Apache Spark, Kafka, Elasticsearch, OpenSearch, Apache Solr" }
+  - { name: Languages, items: "Go, Java, Python, Ruby on Rails" }
+  - { name: Cloud and architecture, items: "Kubernetes, AWS, microservices, hexagonal architecture" }
+  - { name: Leadership, items: "Engineering management, mentoring, agile delivery, information security" }
+certifications:
+  - Certified Kubernetes Administrator (CKA)
+  - Advanced Cloud Native Go
+  - "gRPC [Golang] Master Class: Build Modern API & Microservices"
+  - Sun Certified Java Programmer (SCJP)
+  - Sun Certified Web Component Developer (SCWCD)
+education:
+  degree: B.E., Computer Science and Engineering
+  school: Doctor Babasaheb Ambedkar Marathwada University
+  dates: 2004 to 2008

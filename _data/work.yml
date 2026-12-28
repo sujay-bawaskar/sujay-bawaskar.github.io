@@ -1,0 +1,126 @@
+# Newest first. "summary" shows on the home page, "points" on the resume.
+# "topics" uses the ids from _data/profile.yml. Roles marked "earlier: true"
+# are listed in one line each.
+
+- company: Deutsche Bank
+  place: Berlin
+  title: Lead Engineer, Data and AI Platform
+  from: July 2026
+  to: Present
+  topics: [governance, api, sdlc]
+  summary: Lead engineer in the API Portal team, driving AI governance for the bank and acting as Technical Information Security Officer.
+  points:
+    - Invented and rolled out an AI-enabled SDLC ecosystem built on hexagonal architecture and an ontology, increasing team productivity 20x
+    - Driving AI governance for the bank, turning complex AI onboarding requirements into a clear, repeatable path for engineering teams
+    - Shaping how internal and AI-facing APIs, including MCP, are designed, published and governed on the bank's API portal
+    - Acting as Technical Information Security Officer (TISO) for the team, making sure APIs and AI tooling meet the bank's security and compliance standards
+
+- company: Deutsche Bank
+  place: Berlin
+  title: Lead Engineer, Cash Data Platform
+  from: March 2023
+  to: June 2026
+  topics: [data]
+  summary: Led a team of 6 building data platforms for Cash Management, and delivered a strategic migration to the bank's latest approved technology stack.
+  points:
+    - Delivered a strategic platform migration onto the bank's latest approved technology stack, meeting its modernisation and security goals
+    - Designed and built data pipelines with Apache Airflow and Spark
+    - Introduced Scrum ceremonies tailored to the bank's SDLC and release controls, making deliveries consistent and on time
+    - Managed and mentored a team of 6 engineers, including vendor staff
+    - Set engineering standards for security, scalability and code quality
+
+- company: GetYourGuide
+  place: Berlin
+  title: Engineering Manager, Search Platform
+  from: April 2022
+  to: March 2023
+  topics: [search]
+  summary: Established a new team, set its vision and roadmap, and laid out the architecture of the search platform on Kafka and OpenSearch.
+  points:
+    - Established a new team, defining its vision and roadmap with stakeholders
+    - Laid out the architecture of the search platform and led design discussions
+    - Delivered solutions hands-on with Kafka, OpenSearch on AWS and PostgreSQL
+    - Coached engineers on their career paths and took part in calibration across the organization
+    - Owned system health, including production incidents and post-mortems
+
+- company: expertlead
+  place: Berlin
+  title: Senior Software Engineer, Search Platform
+  from: September 2021
+  to: March 2022
+  topics: [search]
+  summary: Evolved freelancer search into a matching tool that shows how well a profile fits a customer's requirements, using Go and Elasticsearch.
+  points:
+    - Designed and built Elasticsearch-based search for freelancer profiles, with a Go backend
+    - Evolved the existing search application into a matching tool that shows how well a freelancer fits a customer's requirements
+
+- company: Coupa
+  place: Pune
+  title: Senior Software Engineer, Integration Platform
+  from: August 2018
+  to: August 2021
+  topics: [integration]
+  summary: Built the Microsoft Teams and OAuth 2.0 integrations, and a central platform for exchanging messages between components.
+  points:
+    - Designed and developed the Microsoft Teams and OAuth 2.0 integrations
+    - Developed a central message platform for exchanging messages between components
+    - Built microservices in Java and Go on AWS and Kubernetes, alongside the core Ruby on Rails product
+    - Contributed features and fixes to the open source msbotbuilder-go SDK
+
+- company: Xpanxion
+  place: Pune
+  title: Senior Technical Lead, Search Platform
+  from: May 2018
+  to: August 2018
+  topics: [search]
+  summary: Implemented an Apache Solr search platform and stabilised it by moving index ingestion to a queue.
+  points:
+    - Implemented an Apache Solr search platform and stabilised it by moving index ingestion to a queue on AWS SQS
+
+- company: Xpanxion
+  place: Pune
+  title: Technical Lead, Analytics and Search Platform
+  from: April 2015
+  to: May 2018
+  topics: [data, search, integration]
+  summary: Led the analytics platform and added integration extensions to it.
+  points:
+    - Led the analytics platform and added integration extensions to it
+
+- company: Xpanxion
+  place: Pune
+  title: Senior Software Engineer, Analytics Platform
+  from: October 2013
+  to: April 2015
+  topics: [data, integration]
+  summary: Helped develop custom message-oriented middleware that scaled the platform for a growing customer base.
+  points:
+    - Helped develop custom message-oriented middleware that scaled the platform for a growing customer base
+
+- company: US software services group
+  title: Consultant, Apache Camel
+  from: January 2013
+  to: October 2013
+  topics: [integration]
+  earlier: true
+
+- company: IntraEdge
+  title: Senior Java Developer
+  from: August 2011
+  to: January 2013
+  topics: [integration]
+  earlier: true
+
+- company: Persistent Systems
+  title: Module Lead
+  from: May 2010
+  to: August 2011
+  topics: []
+  earlier: true
+
+- company: IBM Global Services
+  title: Associate System Engineer
+  from: August 2008
+  to: May 2010
+  topics: []
+  earlier: true

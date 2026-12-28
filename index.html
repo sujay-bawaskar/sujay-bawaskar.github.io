@@ -1,0 +1,77 @@
+---
+---
+{% assign p = site.data.profile %}
+<section class="hero band">
+  <div>
+    <h1>{{ p.name }}</h1>
+    <p class="role">{{ p.role }}, {{ p.location | split: "," | first }}</p>
+    <p class="lead">{{ p.intro }}</p>
+    <p>{{ p.experience }}</p>
+    <p class="actions">
+      <a class="button" href="{{ p.linkedin }}">Connect on LinkedIn</a>
+      <a class="button quiet" href="{{ '/resume/' | relative_url }}">Read my resume</a>
+    </p>
+  </div>
+  <img src="{{ '/assets/img/sujay.jpg' | relative_url }}" width="360" height="360" alt="Portrait of {{ p.name }}">
+</section>
+
+<section class="band highlight" id="engineering-context">
+  <h2>{{ p.highlight.title }}</h2>
+  <div>
+    <p>{{ p.highlight.text }}</p>
+    <p class="result">{{ p.highlight.result }}</p>
+  </div>
+</section>
+
+<section class="band" id="focus">
+  <h2>What I'm working on</h2>
+  <p class="intro">{{ p.focus_intro }}</p>
+  <div class="three">
+    {% for f in p.focus %}<div><h3>{{ f.title }}</h3><p>{{ f.text }}</p></div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="band work" id="work">
+  <h2>Where I've done it</h2>
+  <div class="chips" role="group" aria-label="Filter roles by area" hidden>
+    <button type="button" data-topic="" aria-pressed="true">All roles</button>
+    {% for t in p.topics %}<button type="button" data-topic="{{ t.id }}" aria-pressed="false">{{ t.name }}</button>
+    {% endfor %}
+  </div>
+  <p class="sr" id="count" role="status"></p>
+  <ol class="rows">
+    {% for w in site.data.work %}
+    <li data-topics="{{ w.topics | join: ' ' }}"{% if w.earlier %} class="earlier"{% endif %}>
+      <p class="when">{{ w.from }} to {{ w.to | replace: 'Present', 'present' }}</p>
+      <div><h3>{{ w.company }}</h3><p>{{ w.title }}</p></div>
+      {% if w.summary %}<p>{{ w.summary }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ol>
+  <p><a href="{{ '/resume/' | relative_url }}">Full details, skills and certifications are on my resume</a></p>
+</section>
+
+<section class="band deep" id="about">
+  <div class="split">
+    <div>
+      <h2>About me</h2>
+      {% for t in p.about %}<p>{{ t }}</p>
+      {% endfor %}
+      <h3>Open source</h3>
+      <p>I contributed to <a href="{{ p.open_source.url }}">{{ p.open_source.name }}</a>, {{ p.open_source.text }}</p>
+    </div>
+    <div>
+      <h2>How I work</h2>
+      <dl>
+        {% for t in p.principles %}<dt>{{ t.title }}</dt><dd>{{ t.text }}</dd>
+        {% endfor %}
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <h2>Working on AI adoption or API platforms? Let's talk.</h2>
+  <a class="button" href="{{ p.linkedin }}">Message me on LinkedIn</a>
+</section>
